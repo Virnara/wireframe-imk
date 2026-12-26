@@ -3,6 +3,11 @@
 ## Tujuan Proyek
 Proyek ini dibuat untuk tugas UTS mata kuliah Interaksi Manusia dan Komputer (IMK). Tujuannya adalah merancang antarmuka web streaming anime yang nyaman dipakai dan mudah dipahami alurnya oleh pengguna.
 
+## Preview Wireframe
+![Wireframe Virnime](wireframe-png/halaman-1.png)
+
+> Versi dokumen asli dapat diunduh melalui [Wireframe-imk.pdf](Wireframe-imk.pdf).
+
 ## Alur Utama Pengguna
 1. **Login:** Pengguna masuk ke akun terlebih dahulu sebelum mengakses konten.
 2. **Beranda:** Menampilkan berbagai poster anime yang tersedia.

@@ -8,6 +8,30 @@ Proyek ini dibuat untuk tugas UTS mata kuliah Interaksi Manusia dan Komputer (IM
 
 > Versi dokumen asli dapat diunduh melalui [Wireframe-imk.pdf](Wireframe-imk.pdf).
 
+## Prototipe Interaktif (Figma)
+- **Link Prototipe Virnime:** [Buka Prototipe di Figma](https://www.figma.com/design/RKz8CFEq2simbxXIsvpCbq/Virnime---Prototipe-IMK?node-id=0-1&t=T12oUfbiX8goVKTR-1)
+- **Alur Utama:** Login → Beranda → Detail & Komunitas → Player & WatchParty → Profil & Backup → Logout
+- **Cara Mencoba:** Mulai dari halaman Login, klik **Masuk ke Virnime**, **Login Google**, atau **Demo 1-Klik** untuk masuk ke seluruh simulasi.
+
+### 00 — Information Architecture
+![Information Architecture Virnime](figma-prototype/00-Information-Architecture.png)
+
+### 01 — Login
+![Login Virnime](figma-prototype/01-Login.png)
+
+### 02 — Beranda
+![Beranda Virnime](figma-prototype/02-Beranda.png)
+
+### 03 — Detail & Komunitas
+![Detail dan Komunitas Virnime](figma-prototype/03-Detail-Komunitas.png)
+
+### 04 — Player & WatchParty
+![Player dan WatchParty Virnime](figma-prototype/04-Player-WatchParty.png)
+
+### 05 — Profil & Backup
+![Profil dan Backup Virnime](figma-prototype/05-Profil-Backup.png)
+
+
 ## Alur Utama Pengguna
 1. **Login:** Pengguna masuk ke akun terlebih dahulu sebelum mengakses konten.
 2. **Beranda:** Menampilkan berbagai poster anime yang tersedia.
